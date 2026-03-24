@@ -1,24 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>JavaScript Basics</title>
-    <link rel="stylesheet" href="style.css">
+    <title>My Profile Form</title>
 </head>
 <body>
-    <img src="/home/moses/Downloads/unilogo.png">
-    <fieldset>
-    <nav>
-       <a href="index.html" class="home">Home</a>
-       <a href="add.html" class="add">Add Numbers</a>
-       <a href="circle.html" class="circle">Area of Circle</a> 
-       <a href="sphere.html" class="sphere">Volume of Sphere</a> 
-       <a href="triangle.html" class="triangle">Area of Triangle</a> 
-       <a href="about.html" class="about">About</a> 
-    </nav>
+    <h2>My Profile</h2>
+    <form>
+        Name: <input type="text" id="name"><br><br>
+        Email: <input type="email" id="email"><br><br>
+        <button type="button" onclick="showInfo()">Submit</button>
+    </form>
+    <p id="output"></p>
 
-    <section class="main">
-        <h2>Welcome to JavaScript Basics</h2>
-    </section>
-    </fieldset>
+    <script>
+        function showInfo()
+        {
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            document.getElementById("output").innerText = "Hello "+ name + "!Your email is "+ email + ".";
+        }
+    </script>
 </body>
 </html>
